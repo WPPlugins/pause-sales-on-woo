@@ -28,7 +28,7 @@ class Eraclito_Woo_Pause_Sales {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.0.0';
+	const VERSION = '2.0.1';
 
 	/**
 	 * Text domain del plugin

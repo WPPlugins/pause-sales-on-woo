@@ -2,9 +2,9 @@
 Contributors: alessio.rosi
 Tags: Woocommerce Pause Sales
 Requires at least: 5.8
-Tested up to: 6.8.3
+Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPL2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -100,9 +100,9 @@ Il plugin include:
 ## Compatibilità
 
 Testato con:
-- WordPress 6.x
-- WooCommerce 10.x
-- PHP 7.2
+- WordPress 6.9
+- WooCommerce 10.4.3
+- PHP 8.2
 - WooCommerce HPOS (High-Performance Order Storage)
 
 ## Supporto
@@ -124,6 +124,12 @@ Questo plugin è rilasciato sotto licenza GPL v2 o successiva.
 2. The message on the shop
 
 == Changelog ==
+
+
+### Versione 2.0.1
+- Compatibilità con Wordpress 6.9
+- Compatibilità con WooCommerce 10.4.3
+
 
 ### Versione 2.0.0
 - Riorganizzata struttura cartelle (classes/ e assets/)
