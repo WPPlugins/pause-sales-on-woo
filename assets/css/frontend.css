@@ -21,6 +21,10 @@
 	top: 0;
 }
 
+.admin-bar .eraclito-pause-message-top {
+	top: 32px;
+}
+
 .eraclito-pause-message-bottom {
 	bottom: 0;
 }
@@ -76,6 +80,12 @@
 
 	.eraclito-pause-message-content {
 		font-size: 14px;
+	}
+}
+
+@media (max-width: 782px) {
+	.admin-bar .eraclito-pause-message-top {
+		top: 46px;
 	}
 }
 

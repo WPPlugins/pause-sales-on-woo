@@ -31,11 +31,22 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 		add_filter( 'woocommerce_is_purchasable', array( $this, 'pause_sales' ), 10, 2 );
 		add_filter( 'woocommerce_variation_is_purchasable', array( $this, 'pause_sales' ), 10, 2 );
 
+		// Blocco add-to-cart e checkout se la pausa è attiva
+		add_filter( 'woocommerce_add_to_cart_validation', array( $this, 'block_add_to_cart' ), 10, 2 );
+		add_action( 'woocommerce_check_cart_items', array( $this, 'block_checkout' ) );
+		add_action( 'woocommerce_checkout_process', array( $this, 'block_checkout' ) );
+
 		// Hook per visualizzare il messaggio
 		add_action( 'wp_footer', array( $this, 'display_pause_message' ) );
 
 		// Carica gli stili frontend
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_frontend_styles' ) );
+
+		// Redirect dal checkout alla home se la pausa è attiva
+		add_action( 'template_redirect', array( $this, 'redirect_from_checkout' ) );
+
+		// Aggiunge classe al body per gestire padding
+		add_filter( 'body_class', array( $this, 'add_pause_body_class' ) );
 	}
 
 	/**
@@ -50,6 +61,73 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 			return false;
 		}
 		return $is_purchasable;
+	}
+
+	/**
+	 * Blocca l'aggiunta al carrello quando la pausa è attiva
+	 *
+	 * @param bool $passed  Valore di validazione.
+	 * @param int  $product_id ID prodotto.
+	 * @return bool
+	 */
+	public function block_add_to_cart( $passed, $product_id ) {
+		if ( ! $this->is_pause_enabled() ) {
+			return $passed;
+		}
+
+		$message = apply_filters(
+			'eraclito_wc_pause_add_to_cart_message',
+			__( 'Le vendite sono temporaneamente sospese. Ci scusiamo per il disagio.', ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN )
+		);
+
+		wc_add_notice(
+			$message,
+			'error'
+		);
+		return false;
+	}
+
+	/**
+	 * Blocca il checkout se la pausa è attiva
+	 */
+	public function block_checkout() {
+		if ( ! $this->is_pause_enabled() ) {
+			return;
+		}
+
+		$message = apply_filters(
+			'eraclito_wc_pause_checkout_message',
+			__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN )
+		);
+
+		wc_add_notice(
+			$message,
+			'error'
+		);
+	}
+
+	/**
+	 * Redirect dalla pagina checkout alla home quando la pausa è attiva
+	 */
+	public function redirect_from_checkout() {
+		if ( ! $this->is_pause_enabled() ) {
+			return;
+		}
+
+		if ( is_admin() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+			return;
+		}
+
+		if ( function_exists( 'is_checkout' ) && is_checkout() && ! is_order_received_page() ) {
+			$message = apply_filters(
+				'eraclito_wc_pause_checkout_message',
+				__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN )
+			);
+			wc_add_notice( $message, 'error' );
+
+			wp_safe_redirect( home_url( '/' ) );
+			exit;
+		}
 	}
 
 	/**
@@ -107,6 +185,27 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 			array(),
 			ERACLITO_WOO_PAUSE_SALES_VERSION
 		);
+	}
+
+	/**
+	 * Aggiunge classi al body per evitare sovrapposizioni del banner
+	 *
+	 * @param array $classes Classi body esistenti.
+	 * @return array
+	 */
+	public function add_pause_body_class( $classes ) {
+		if ( ! $this->is_pause_enabled() ) {
+			return $classes;
+		}
+
+		$position = $this->get_position();
+		if ( 'bottom' === $position ) {
+			$classes[] = 'eraclito-pause-active-bottom';
+		} else {
+			$classes[] = 'eraclito-pause-active-top';
+		}
+
+		return $classes;
 	}
 
 	/**

@@ -19,7 +19,7 @@ Pause Sales for WooCommerce permette di disabilitare temporaneamente gli acquist
 ## Requisiti
 
 - WordPress 5.6 o superiore
-- PHP 7.4 o superiore
+- PHP 7.2 o superiore
 - WooCommerce 5.0 o superiore
 
 ## Installazione
@@ -92,16 +92,12 @@ Per aggiungere nuove traduzioni, consulta `languages/README.md`
 ## Compatibilità
 
 Testato con:
-- WordPress 6.9
-- WooCommerce 10.4.3
-- PHP 8.2
+- WordPress 6.x
+- WooCommerce 8.x
+- PHP 7.2 - 8.2
 - WooCommerce HPOS (High-Performance Order Storage)
 
 ## Changelog
-
-### Versione 2.0.1
-- Compatibilità con Wordpress 6.9
-- Compatibilità con WooCommerce 10.4.3
 
 ### Versione 2.0.0
 - Riorganizzata struttura cartelle (classes/ e assets/)
