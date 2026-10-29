@@ -1,11 +1,10 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR Eraclito - Alessio Rosi
+# Copyright (C) 2026 Eraclito - Alessio Rosi
 # This file is distributed under the GPL2 license.
 msgid ""
 msgstr ""
-"Project-Id-Version: Pause Sales for WooCommerce 2.0.0\n"
+"Project-Id-Version: Pause Sales for WooCommerce 2.0.4\n"
 "Report-Msgid-Bugs-To: https://www.eraclito.it\n"
-"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"POT-Creation-Date: 2026-10-30 00:50+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -14,88 +13,98 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: classes/class-eraclito-woo-pause-sales.php:152
-#, php-format
-msgid "<strong>%s</strong> richiede che WooCommerce sia installato e attivo."
-msgstr ""
-
-#: classes/class-eraclito-woo-pause-sales.php:208
-msgid "Non è possibile deserializzare l'istanza singleton."
-msgstr ""
-
 #: classes/class-eraclito-woo-pause-sales-admin.php:62
 #: classes/class-eraclito-woo-pause-sales-admin.php:63
 msgid "Pause Sales"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:101
+#: classes/class-eraclito-woo-pause-sales-admin.php:108
 msgid "Impostazioni di Pausa Vendite"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:110
+#: classes/class-eraclito-woo-pause-sales-admin.php:116
 msgid "Metti in Pausa le Vendite"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:117
+#: classes/class-eraclito-woo-pause-sales-admin.php:124
 msgid "Messaggio di Pausa"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:124
+#: classes/class-eraclito-woo-pause-sales-admin.php:132
 msgid "Posizione del Messaggio"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:131
+#: classes/class-eraclito-woo-pause-sales-admin.php:140
 msgid "Colore Sfondo del Messaggio"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:138
+#: classes/class-eraclito-woo-pause-sales-admin.php:148
 msgid "Colore Testo del Messaggio"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:178
+#: classes/class-eraclito-woo-pause-sales-admin.php:189
 msgid "Impostazioni salvate."
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:187
+#: classes/class-eraclito-woo-pause-sales-admin.php:202
 msgid "Salva Impostazioni"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:196
+#: classes/class-eraclito-woo-pause-sales-admin.php:213
 msgid "Configura le impostazioni per mettere in pausa le vendite su WooCommerce e visualizzare un messaggio personalizzato ai clienti."
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:206
+#: classes/class-eraclito-woo-pause-sales-admin.php:224
 msgid "Attiva la pausa delle vendite"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:209
+#: classes/class-eraclito-woo-pause-sales-admin.php:227
 msgid "Quando attivato, tutti i prodotti WooCommerce non saranno più acquistabili."
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:222
+#: classes/class-eraclito-woo-pause-sales-admin.php:243
 msgid "Inserisci il messaggio da mostrare ai clienti..."
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:224
+#: classes/class-eraclito-woo-pause-sales-admin.php:246
 msgid "Il messaggio verrà visualizzato in un banner sulla parte superiore o inferiore del sito."
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:235
+#: classes/class-eraclito-woo-pause-sales-admin.php:259
 msgid "Alto"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:238
+#: classes/class-eraclito-woo-pause-sales-admin.php:262
 msgid "Basso"
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:241
+#: classes/class-eraclito-woo-pause-sales-admin.php:266
 msgid "Scegli dove posizionare il messaggio sulla pagina."
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:254
+#: classes/class-eraclito-woo-pause-sales-admin.php:284
 msgid "Scegli il colore di sfondo del banner."
 msgstr ""
 
-#: classes/class-eraclito-woo-pause-sales-admin.php:267
+#: classes/class-eraclito-woo-pause-sales-admin.php:302
 msgid "Scegli il colore del testo del banner."
+msgstr ""
+
+#: classes/class-eraclito-woo-pause-sales-frontend.php:80
+msgid "Le vendite sono temporaneamente sospese. Ci scusiamo per il disagio."
+msgstr ""
+
+#: classes/class-eraclito-woo-pause-sales-frontend.php:100
+#: classes/class-eraclito-woo-pause-sales-frontend.php:124
+msgid "Il checkout è temporaneamente disabilitato perché le vendite sono in pausa."
+msgstr ""
+
+#. translators: %s: Nome del plugin
+#: classes/class-eraclito-woo-pause-sales.php:142
+#, php-format
+msgid "<strong>%s</strong> richiede che WooCommerce sia installato e attivo."
+msgstr ""
+
+#: classes/class-eraclito-woo-pause-sales.php:196
+msgid "Non è possibile deserializzare l'istanza singleton."
 msgstr ""

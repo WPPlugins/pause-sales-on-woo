@@ -77,7 +77,7 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 
 		$message = apply_filters(
 			'eraclito_wc_pause_add_to_cart_message',
-			__( 'Le vendite sono temporaneamente sospese. Ci scusiamo per il disagio.', ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN )
+			__( 'Le vendite sono temporaneamente sospese. Ci scusiamo per il disagio.', 'eraclito-woo-pause-sales' )
 		);
 
 		wc_add_notice(
@@ -97,7 +97,7 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 
 		$message = apply_filters(
 			'eraclito_wc_pause_checkout_message',
-			__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN )
+			__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', 'eraclito-woo-pause-sales' )
 		);
 
 		wc_add_notice(
@@ -121,7 +121,7 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 		if ( function_exists( 'is_checkout' ) && is_checkout() && ! is_order_received_page() ) {
 			$message = apply_filters(
 				'eraclito_wc_pause_checkout_message',
-				__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN )
+				__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', 'eraclito-woo-pause-sales' )
 			);
 			wc_add_notice( $message, 'error' );
 

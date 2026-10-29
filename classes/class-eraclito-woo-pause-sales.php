@@ -28,7 +28,7 @@ class Eraclito_Woo_Pause_Sales {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.0.2';
+	const VERSION = '2.0.4';
 
 	/**
 	 * Text domain del plugin
@@ -86,7 +86,7 @@ class Eraclito_Woo_Pause_Sales {
 			define( 'ERACLITO_WOO_PAUSE_SALES_PLUGIN_URL', plugin_dir_url( dirname( __FILE__ ) ) );
 		}
 		if ( ! defined( 'ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN' ) ) {
-			define( 'ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN', self::TEXT_DOMAIN );
+			define( 'ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN', 'eraclito-woo-pause-sales' );
 		}
 	}
 
@@ -139,7 +139,7 @@ class Eraclito_Woo_Pause_Sales {
 				echo wp_kses_post(
 					sprintf(
 						/* translators: %s: Nome del plugin */
-						__( '<strong>%s</strong> richiede che WooCommerce sia installato e attivo.', self::TEXT_DOMAIN ),
+						__( '<strong>%s</strong> richiede che WooCommerce sia installato e attivo.', 'eraclito-woo-pause-sales' ),
 						'Pause Sales for WooCommerce'
 					)
 				);
@@ -193,6 +193,6 @@ class Eraclito_Woo_Pause_Sales {
 	 * Previeni l'unserialize dell'istanza
 	 */
 	public function __wakeup() {
-		throw new Exception( __( 'Non è possibile deserializzare l\'istanza singleton.', self::TEXT_DOMAIN ) );
+		throw new Exception( __( 'Non è possibile deserializzare l\'istanza singleton.', 'eraclito-woo-pause-sales' ) );
 	}
 }
