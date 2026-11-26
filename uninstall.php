@@ -23,6 +23,9 @@ function eraclito_woo_pause_sales_uninstall() {
 		'eraclito_wc_pause_message',
 		'eraclito_wc_pause_message_position',
 		'eraclito_wc_pause_message_bg_color',
+		'eraclito_wc_pause_message_bg_gradient',
+		'eraclito_wc_pause_message_bg_color_end',
+		'eraclito_wc_pause_message_bg_direction',
 		'eraclito_wc_pause_message_text_color',
 	);
 

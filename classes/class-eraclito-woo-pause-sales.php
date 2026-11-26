@@ -28,7 +28,7 @@ class Eraclito_Woo_Pause_Sales {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.0.4';
+	const VERSION = '2.1.1';
 
 	/**
 	 * Text domain del plugin
@@ -139,7 +139,7 @@ class Eraclito_Woo_Pause_Sales {
 				echo wp_kses_post(
 					sprintf(
 						/* translators: %s: Nome del plugin */
-						__( '<strong>%s</strong> richiede che WooCommerce sia installato e attivo.', 'eraclito-woo-pause-sales' ),
+						__( '<strong>%s</strong> requires WooCommerce to be installed and active.', 'eraclito-woo-pause-sales' ),
 						'Pause Sales for WooCommerce'
 					)
 				);
@@ -193,6 +193,6 @@ class Eraclito_Woo_Pause_Sales {
 	 * Previeni l'unserialize dell'istanza
 	 */
 	public function __wakeup() {
-		throw new Exception( __( 'Non è possibile deserializzare l\'istanza singleton.', 'eraclito-woo-pause-sales' ) );
+		throw new Exception( __( 'Cannot unserialize the singleton instance.', 'eraclito-woo-pause-sales' ) );
 	}
 }

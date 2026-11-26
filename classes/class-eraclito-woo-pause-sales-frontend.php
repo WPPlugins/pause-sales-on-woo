@@ -77,7 +77,7 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 
 		$message = apply_filters(
 			'eraclito_wc_pause_add_to_cart_message',
-			__( 'Le vendite sono temporaneamente sospese. Ci scusiamo per il disagio.', 'eraclito-woo-pause-sales' )
+			__( 'Sales are temporarily suspended. We apologize for the inconvenience.', 'eraclito-woo-pause-sales' )
 		);
 
 		wc_add_notice(
@@ -97,7 +97,7 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 
 		$message = apply_filters(
 			'eraclito_wc_pause_checkout_message',
-			__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', 'eraclito-woo-pause-sales' )
+			__( 'Checkout is temporarily disabled because sales are paused.', 'eraclito-woo-pause-sales' )
 		);
 
 		wc_add_notice(
@@ -121,7 +121,7 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 		if ( function_exists( 'is_checkout' ) && is_checkout() && ! is_order_received_page() ) {
 			$message = apply_filters(
 				'eraclito_wc_pause_checkout_message',
-				__( 'Il checkout è temporaneamente disabilitato perché le vendite sono in pausa.', 'eraclito-woo-pause-sales' )
+				__( 'Checkout is temporarily disabled because sales are paused.', 'eraclito-woo-pause-sales' )
 			);
 			wc_add_notice( $message, 'error' );
 
@@ -156,14 +156,14 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 	 * Renderizza il messaggio di pausa
 	 *
 	 * @param string $message    Messaggio da visualizzare.
-	 * @param string $bg_color   Colore di sfondo.
+	 * @param string $bg_color   Dichiarazioni CSS dello sfondo.
 	 * @param string $text_color Colore del testo.
 	 * @param string $position   Posizione (top/bottom).
 	 */
 	private function render_pause_message( $message, $bg_color, $text_color, $position ) {
 		$position_class = 'top' === $position ? 'eraclito-pause-message-top' : 'eraclito-pause-message-bottom';
 		?>
-		<div class="eraclito-pause-message <?php echo esc_attr( $position_class ); ?>" style="background-color: <?php echo esc_attr( $bg_color ); ?>; color: <?php echo esc_attr( $text_color ); ?>;">
+		<div class="eraclito-pause-message <?php echo esc_attr( $position_class ); ?>" style="<?php echo esc_attr( $bg_color ); ?> color: <?php echo esc_attr( $text_color ); ?>;">
 			<div class="eraclito-pause-message-content">
 				<?php echo wp_kses_post( wpautop( $message ) ); ?>
 			</div>
@@ -227,12 +227,26 @@ class Eraclito_Woo_Pause_Sales_Frontend {
 	}
 
 	/**
-	 * Ottiene il colore di sfondo
+	 * Ottiene le dichiarazioni CSS dello sfondo (colore o gradiente)
 	 *
 	 * @return string
 	 */
 	private function get_bg_color() {
-		return get_option( 'eraclito_wc_pause_message_bg_color', '#ff0000' );
+		$start = get_option( 'eraclito_wc_pause_message_bg_color', '#ff0000' );
+
+		if ( get_option( 'eraclito_wc_pause_message_bg_gradient', false ) ) {
+			$end = get_option( 'eraclito_wc_pause_message_bg_color_end', '#990000' );
+			$angles    = array(
+				'horizontal' => '90deg',
+				'vertical'   => '180deg',
+				'diagonal'   => '135deg',
+			);
+			$direction = get_option( 'eraclito_wc_pause_message_bg_direction', 'horizontal' );
+			$angle     = isset( $angles[ $direction ] ) ? $angles[ $direction ] : $angles['horizontal'];
+			return sprintf( 'background-color: %1$s; background-image: linear-gradient(%3$s, %1$s, %2$s);', $start, $end, $angle );
+		}
+
+		return sprintf( 'background-color: %s;', $start );
 	}
 
 	/**

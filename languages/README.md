@@ -31,7 +31,7 @@ msgfmt -o eraclito-woo-pause-sales-it_IT.mo eraclito-woo-pause-sales-it_IT.po
 
 ## Lingua predefinita
 
-Il plugin utilizza l'italiano come lingua predefinita. Tutti i testi nel codice sono in italiano.
+Le stringhe nel codice sono in inglese. La traduzione italiana (it_IT) viene caricata automaticamente quando il sito è in italiano.
 
 ## Aggiungere nuove traduzioni
 

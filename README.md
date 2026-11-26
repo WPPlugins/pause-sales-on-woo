@@ -84,7 +84,8 @@ Il plugin segue le best practice WordPress/WooCommerce:
 ## Traduzioni
 
 Il plugin include:
-- Italiano (it_IT) - Lingua predefinita
+- Inglese - lingua del codice
+- Italiano (it_IT) - traduzione inclusa
 - File POT per nuove traduzioni
 
 Per aggiungere nuove traduzioni, consulta `languages/README.md`
@@ -98,6 +99,15 @@ Testato con:
 - WooCommerce HPOS (High-Performance Order Storage)
 
 ## Changelog
+
+### Versione 2.1.1
+- Compatibilità verificata con WordPress 7.1.5 e WooCommerce 11.3.1
+
+### Versione 2.1.0
+- Nuova pagina impostazioni con layout Eraclito (banner, tab, pannelli)
+- Sfondo del banner a gradiente con colore iniziale, finale e direzione
+- Stringhe del codice in inglese, traduzione italiana inclusa
+- Aggiunti icone e banner (`wporg-assets/`)
 
 ### Versione 2.0.0
 - Riorganizzata struttura cartelle (classes/ e assets/)

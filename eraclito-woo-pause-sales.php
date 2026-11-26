@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Pause Sales for WooCommerce
  * Plugin URI: https://www.eraclito.it
- * Description: Plugin per mettere in pausa le vendite su WooCommerce e visualizzare un messaggio personalizzato ai clienti.
- * Version: 2.0.4
+ * Description: Pause WooCommerce sales and show a custom message to your customers.
+ * Version: 2.1.1
  * Author: Eraclito - Alessio Rosi
  * Author URI: https://www.eraclito.it
  * License: GPL2
@@ -12,9 +12,9 @@
  * Domain Path: /languages
  * Requires at least: 5.8
  * Requires PHP: 7.4
- * Tested up to: 7.1.4
+ * Tested up to: 7.1.5
  * WC requires at least: 5.0
- * WC tested up to: 11.2.1
+ * WC tested up to: 11.3.1
  *
  * @package Eraclito_Woo_Pause_Sales
  */
