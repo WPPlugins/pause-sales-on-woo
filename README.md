@@ -61,8 +61,8 @@ eraclito-woo-pause-sales/
 │   ├── class-eraclito-woo-pause-sales-admin.php
 │   └── class-eraclito-woo-pause-sales-frontend.php
 ├── languages/
-│   ├── eraclito-woo-pause-sales.pot
-│   ├── eraclito-woo-pause-sales-it_IT.po
+│   ├── pause-sales-on-woo.pot
+│   ├── pause-sales-on-woo-it_IT.po
 │   └── README.md
 ├── eraclito-woo-pause-sales.php
 ├── uninstall.php
@@ -99,6 +99,9 @@ Testato con:
 - WooCommerce HPOS (High-Performance Order Storage)
 
 ## Changelog
+
+### Versione 2.1.2
+- Text domain allineato allo slug del plugin
 
 ### Versione 2.1.1
 - Compatibilità verificata con WordPress 7.1.5 e WooCommerce 11.3.1

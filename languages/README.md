@@ -4,8 +4,8 @@ Questa cartella contiene i file di traduzione del plugin.
 
 ## File disponibili
 
-- `eraclito-woo-pause-sales.pot` - Template di traduzione (base per nuove traduzioni)
-- `eraclito-woo-pause-sales-it_IT.po` - Traduzione italiana
+- `pause-sales-on-woo.pot` - Template di traduzione (base per nuove traduzioni)
+- `pause-sales-on-woo-it_IT.po` - Traduzione italiana
 
 ## Come compilare i file .mo
 
@@ -14,7 +14,7 @@ Per compilare i file .mo dai file .po, puoi usare uno dei seguenti metodi:
 ### Metodo 1: Utilizzare msgfmt (gettext)
 
 ```bash
-msgfmt -o eraclito-woo-pause-sales-it_IT.mo eraclito-woo-pause-sales-it_IT.po
+msgfmt -o pause-sales-on-woo-it_IT.mo pause-sales-on-woo-it_IT.po
 ```
 
 ### Metodo 2: Utilizzare Poedit
@@ -36,6 +36,6 @@ Le stringhe nel codice sono in inglese. La traduzione italiana (it_IT) viene car
 ## Aggiungere nuove traduzioni
 
 1. Copia il file `.pot` come base
-2. Rinominalo secondo il codice locale (es. `eraclito-woo-pause-sales-en_US.po`)
+2. Rinominalo secondo il codice locale (es. `pause-sales-on-woo-en_US.po`)
 3. Traduci le stringhe
 4. Compila il file .mo corrispondente

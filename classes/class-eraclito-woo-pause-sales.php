@@ -28,14 +28,14 @@ class Eraclito_Woo_Pause_Sales {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.1.1';
+	const VERSION = '2.1.2';
 
 	/**
 	 * Text domain del plugin
 	 *
 	 * @var string
 	 */
-	const TEXT_DOMAIN = 'eraclito-woo-pause-sales';
+	const TEXT_DOMAIN = 'pause-sales-on-woo';
 
 	/**
 	 * Istanza della classe Admin
@@ -86,7 +86,7 @@ class Eraclito_Woo_Pause_Sales {
 			define( 'ERACLITO_WOO_PAUSE_SALES_PLUGIN_URL', plugin_dir_url( dirname( __FILE__ ) ) );
 		}
 		if ( ! defined( 'ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN' ) ) {
-			define( 'ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN', 'eraclito-woo-pause-sales' );
+			define( 'ERACLITO_WOO_PAUSE_SALES_TEXT_DOMAIN', 'pause-sales-on-woo' );
 		}
 	}
 
@@ -139,7 +139,7 @@ class Eraclito_Woo_Pause_Sales {
 				echo wp_kses_post(
 					sprintf(
 						/* translators: %s: Nome del plugin */
-						__( '<strong>%s</strong> requires WooCommerce to be installed and active.', 'eraclito-woo-pause-sales' ),
+						__( '<strong>%s</strong> requires WooCommerce to be installed and active.', 'pause-sales-on-woo' ),
 						'Pause Sales for WooCommerce'
 					)
 				);
@@ -193,6 +193,6 @@ class Eraclito_Woo_Pause_Sales {
 	 * Previeni l'unserialize dell'istanza
 	 */
 	public function __wakeup() {
-		throw new Exception( __( 'Cannot unserialize the singleton instance.', 'eraclito-woo-pause-sales' ) );
+		throw new Exception( __( 'Cannot unserialize the singleton instance.', 'pause-sales-on-woo' ) );
 	}
 }

@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: Pause Sales for WooCommerce 2.1.1\n"
 "Report-Msgid-Bugs-To: https://www.eraclito.it\n"
 "POT-Creation-Date: 2026-11-26 10:50+0100\n"
-"PO-Revision-Date: 2026-11-26 10:50+0100\n"
+"PO-Revision-Date: 2026-12-02 00:00+0100\n"
 "Last-Translator: Alessio Rosi <info@eraclito.it>\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
@@ -20,13 +20,13 @@ msgid "<strong>%s</strong> requires WooCommerce to be installed and active."
 msgstr "<strong>%s</strong> richiede che WooCommerce sia installato e attivo."
 
 msgid "Bottom"
-msgstr "Basso"
+msgstr "In basso"
 
 msgid "Cannot unserialize the singleton instance."
 msgstr "Non è possibile deserializzare l'istanza singleton."
 
 msgid "Checkout is temporarily disabled because sales are paused."
-msgstr "Il checkout è temporaneamente disabilitato perché le vendite sono in pausa."
+msgstr "Il pagamento è temporaneamente disabilitato perché le vendite sono in pausa."
 
 
 msgid "Choose the banner text color."
@@ -48,31 +48,31 @@ msgid "Enable sales pause"
 msgstr "Attiva la pausa delle vendite"
 
 msgid "Enter the message to show to customers..."
-msgstr "Inserisci il messaggio da mostrare ai clienti..."
+msgstr "Inserisci il messaggio da mostrare ai clienti…"
 
 msgid "Message"
 msgstr "Messaggio"
 
 msgid "Message Background Color"
-msgstr "Colore Sfondo del Messaggio"
+msgstr "Colore di sfondo del messaggio"
 
 msgid "Message Position"
-msgstr "Posizione del Messaggio"
+msgstr "Posizione del messaggio"
 
 msgid "Message Text Color"
-msgstr "Colore Testo del Messaggio"
+msgstr "Colore del testo del messaggio"
 
 msgid "Pause"
 msgstr "Pausa"
 
 msgid "Pause Message"
-msgstr "Messaggio di Pausa"
+msgstr "Messaggio di pausa"
 
 msgid "Pause sales"
-msgstr "Metti in Pausa le Vendite"
+msgstr "Metti in pausa le vendite"
 
 msgid "Pause Sales"
-msgstr "Pausa Vendite"
+msgstr "Pausa vendite"
 
 msgid "Pause WooCommerce sales and show a custom message to your customers."
 msgstr "Metti in pausa le vendite di WooCommerce e mostra un messaggio personalizzato ai clienti."
@@ -81,10 +81,10 @@ msgid "Sales are temporarily suspended. We apologize for the inconvenience."
 msgstr "Le vendite sono temporaneamente sospese. Ci scusiamo per il disagio."
 
 msgid "Sales Pause Settings"
-msgstr "Impostazioni di Pausa Vendite"
+msgstr "Impostazioni di pausa vendite"
 
 msgid "Save Settings"
-msgstr "Salva Impostazioni"
+msgstr "Salva impostazioni"
 
 msgid "Settings saved."
 msgstr "Impostazioni salvate."
@@ -93,13 +93,13 @@ msgid "Text, position and colors of the banner shown on the site."
 msgstr "Testo, posizione e colori del banner mostrato nel sito."
 
 msgid "The message will be shown in a banner at the top or bottom of the site."
-msgstr "Il messaggio verrà visualizzato in un banner sulla parte superiore o inferiore del sito."
+msgstr "Il messaggio viene mostrato in un banner in alto o in basso nel sito."
 
 msgid "Top"
-msgstr "Alto"
+msgstr "In alto"
 
 msgid "When enabled, all WooCommerce products can no longer be purchased."
-msgstr "Quando attivato, tutti i prodotti WooCommerce non saranno più acquistabili."
+msgstr "Quando abilitata, non sarà più possibile acquistare nessun prodotto WooCommerce."
 
 msgid "Start color"
 msgstr "Colore iniziale"
@@ -120,7 +120,7 @@ msgid "Vertical (top to bottom)"
 msgstr "Verticale (dall'alto in basso)"
 
 msgid "Diagonal (top left to bottom right)"
-msgstr "Diagonale (da alto a sinistra a basso a destra)"
+msgstr "Diagonale (da alto sinistra a basso destra)"
 
 msgid "Choose the banner background color. With the gradient enabled it goes from the start color to the end color in the chosen direction."
-msgstr "Scegli il colore di sfondo del banner. Con il gradiente attivo passa dal colore iniziale al colore finale nella direzione scelta."
+msgstr "Scegli il colore di sfondo del banner. Con il gradiente abilitato passa dal colore iniziale al colore finale nella direzione scelta."

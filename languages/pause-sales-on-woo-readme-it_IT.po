@@ -1,0 +1,49 @@
+# Italian translation of the readme of Pause Sales for WooCommerce.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pause Sales for WooCommerce 2.1.1 (readme)\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pause-sales-on-woo\n"
+"PO-Revision-Date: 2026-12-02 00:00+0100\n"
+"Last-Translator: Alessio Rosi <info@eraclito.it>\n"
+"Language-Team: Italian\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "The Plugin let you  pause sales on WooCommerce and display a personalized message"
+msgstr "Il plugin ti permette di mettere in pausa le vendite su WooCommerce e di mostrare un messaggio personalizzato."
+
+msgid "The Plugin let you  pause sales on WooCommerce and display a personalized message on custom location and personalized color"
+msgstr "Il plugin ti permette di mettere in pausa le vendite su WooCommerce e di mostrare un messaggio personalizzato, nella posizione e con i colori che preferisci."
+
+msgid "More plugins by Eraclito"
+msgstr "Altri plugin di Eraclito"
+
+msgid "[Eraclito Limit Product Quantity](https://wordpress.org/plugins/eraclito-limit-product-quantity/) - limit the maximum quantity of a product that can be purchased per order and warn customers when the limit is reached."
+msgstr "[Eraclito Limit Product Quantity](https://it.wordpress.org/plugins/eraclito-limit-product-quantity/) - limita la quantità massima di un prodotto acquistabile per ordine e avvisa i clienti quando il limite viene raggiunto."
+
+msgid "[Payment Method Order Column](https://wordpress.org/plugins/payment-method-order-column/) - add a payment method column to the WooCommerce orders list, with filtering and sorting."
+msgstr "[Payment Method Order Column](https://it.wordpress.org/plugins/payment-method-order-column/) - aggiungi una colonna con il metodo di pagamento all'elenco ordini di WooCommerce, con filtri e ordinamento."
+
+msgid "[Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integrate Poste Italiane Delivery Business shipping and tracking into WooCommerce."
+msgstr "[Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integra la spedizione e il tracciamento di Poste Italiane Delivery Business in WooCommerce."
+
+msgid "Just install by wordpress plugin directory or download the plugin and upload to your wordpress site"
+msgstr "Installa il plugin dalla directory dei plugin di WordPress, oppure scaricalo e caricalo sul tuo sito WordPress."
+
+msgid "The Pause tab: enable or disable the sales pause"
+msgstr "La scheda Pausa: abilita o disabilita la pausa delle vendite."
+
+msgid "The Message tab: text, position, gradient colors and direction"
+msgstr "La scheda Messaggio: testo, posizione, colori del gradiente e direzione."
+
+msgid "The banner shown to customers on the shop"
+msgstr "Il banner mostrato ai clienti nel negozio."
+
+msgid "Initial commit"
+msgstr "Commit iniziale."
+
+msgid "Fix functions names and license declaration"
+msgstr "Correzione dei nomi delle funzioni e della dichiarazione della licenza."

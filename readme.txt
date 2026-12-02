@@ -4,7 +4,7 @@ Tags: Woocommerce Pause Sales
 Requires at least: 5.8
 Tested up to: 7.1.5
 Requires PHP: 7.4
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 License: GPL2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -28,6 +28,9 @@ Just install by wordpress plugin directory or download the plugin and upload to 
 3. The banner shown to customers on the shop
 
 == Changelog ==
+
+= 2.1.2 =
+* Text domain allineato allo slug del plugin.
 
 = 2.1.1 =
 * Bump compatibilità WordPress a 7.1.5 e WooCommerce a 11.3.1.

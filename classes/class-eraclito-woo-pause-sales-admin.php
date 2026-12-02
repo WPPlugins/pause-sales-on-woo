@@ -66,8 +66,8 @@ class Eraclito_Woo_Pause_Sales_Admin {
 	public function add_admin_menu() {
 		add_submenu_page(
 			'woocommerce',
-			__( 'Pause Sales', 'eraclito-woo-pause-sales' ),
-			__( 'Pause Sales', 'eraclito-woo-pause-sales' ),
+			__( 'Pause Sales', 'pause-sales-on-woo' ),
+			__( 'Pause Sales', 'pause-sales-on-woo' ),
 			'manage_options',
 			$this->page_slug,
 			array( $this, 'render_settings_page' )
@@ -130,7 +130,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 		// Aggiungi sezione impostazioni
 		add_settings_section(
 			$this->settings_section,
-			__( 'Sales Pause Settings', 'eraclito-woo-pause-sales' ),
+			__( 'Sales Pause Settings', 'pause-sales-on-woo' ),
 			array( $this, 'render_settings_section' ),
 			$this->page_slug
 		);
@@ -145,7 +145,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 		// Aggiungi campi
 		add_settings_field(
 			'eraclito_wc_pause_enabled',
-			__( 'Pause sales', 'eraclito-woo-pause-sales' ),
+			__( 'Pause sales', 'pause-sales-on-woo' ),
 			array( $this, 'render_enabled_field' ),
 			$this->page_slug,
 			$this->settings_section
@@ -153,7 +153,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 
 		add_settings_field(
 			'eraclito_wc_pause_message',
-			__( 'Pause Message', 'eraclito-woo-pause-sales' ),
+			__( 'Pause Message', 'pause-sales-on-woo' ),
 			array( $this, 'render_message_field' ),
 			$this->page_slug,
 			$this->message_section
@@ -161,7 +161,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 
 		add_settings_field(
 			'eraclito_wc_pause_message_position',
-			__( 'Message Position', 'eraclito-woo-pause-sales' ),
+			__( 'Message Position', 'pause-sales-on-woo' ),
 			array( $this, 'render_position_field' ),
 			$this->page_slug,
 			$this->message_section
@@ -169,7 +169,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 
 		add_settings_field(
 			'eraclito_wc_pause_message_bg_color',
-			__( 'Message Background Color', 'eraclito-woo-pause-sales' ),
+			__( 'Message Background Color', 'pause-sales-on-woo' ),
 			array( $this, 'render_bg_color_field' ),
 			$this->page_slug,
 			$this->message_section
@@ -177,7 +177,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 
 		add_settings_field(
 			'eraclito_wc_pause_message_text_color',
-			__( 'Message Text Color', 'eraclito-woo-pause-sales' ),
+			__( 'Message Text Color', 'pause-sales-on-woo' ),
 			array( $this, 'render_text_color_field' ),
 			$this->page_slug,
 			$this->message_section
@@ -229,7 +229,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 			add_settings_error(
 				'eraclito_wc_pause_messages',
 				'eraclito_wc_pause_message',
-				__( 'Settings saved.', 'eraclito-woo-pause-sales' ),
+				__( 'Settings saved.', 'pause-sales-on-woo' ),
 				'success'
 			);
 		}
@@ -238,8 +238,8 @@ class Eraclito_Woo_Pause_Sales_Admin {
 		<div class="wrap epw-wrap">
 			<div class="epw-header">
 				<div class="epw-header-text">
-					<h1><span class="dashicons dashicons-controls-pause" aria-hidden="true"></span><?php esc_html_e( 'Pause Sales', 'eraclito-woo-pause-sales' ); ?></h1>
-					<p><?php esc_html_e( 'Pause WooCommerce sales and show a custom message to your customers.', 'eraclito-woo-pause-sales' ); ?></p>
+					<h1><span class="dashicons dashicons-controls-pause" aria-hidden="true"></span><?php esc_html_e( 'Pause Sales', 'pause-sales-on-woo' ); ?></h1>
+					<p><?php esc_html_e( 'Pause WooCommerce sales and show a custom message to your customers.', 'pause-sales-on-woo' ); ?></p>
 				</div>
 				<div class="epw-header-logo"><img src="<?php echo esc_url( ERACLITO_WOO_PAUSE_SALES_PLUGIN_URL . 'assets/img/logo-eraclito.png' ); ?>" alt="Eraclito" /></div>
 				<span class="epw-ribbon"><span>V.<?php echo esc_html( ERACLITO_WOO_PAUSE_SALES_VERSION ); ?></span></span>
@@ -248,8 +248,8 @@ class Eraclito_Woo_Pause_Sales_Admin {
 			<?php settings_errors( 'eraclito_wc_pause_messages' ); ?>
 
 			<nav class="epw-tabs" role="tablist">
-				<a href="#pausa" class="epw-tab is-active" data-tab="pausa"><?php esc_html_e( 'Pause', 'eraclito-woo-pause-sales' ); ?></a>
-				<a href="#messaggio" class="epw-tab" data-tab="messaggio"><?php esc_html_e( 'Message', 'eraclito-woo-pause-sales' ); ?></a>
+				<a href="#pausa" class="epw-tab is-active" data-tab="pausa"><?php esc_html_e( 'Pause', 'pause-sales-on-woo' ); ?></a>
+				<a href="#messaggio" class="epw-tab" data-tab="messaggio"><?php esc_html_e( 'Message', 'pause-sales-on-woo' ); ?></a>
 			</nav>
 
 			<form method="post" action="options.php">
@@ -257,8 +257,8 @@ class Eraclito_Woo_Pause_Sales_Admin {
 
 				<div class="epw-tab-pane" data-pane="pausa">
 					<div class="epw-panel">
-						<h2 class="epw-panel-title"><?php esc_html_e( 'Sales Pause Settings', 'eraclito-woo-pause-sales' ); ?></h2>
-						<p class="epw-panel-sub"><?php esc_html_e( 'Configure the settings to pause sales on WooCommerce.', 'eraclito-woo-pause-sales' ); ?></p>
+						<h2 class="epw-panel-title"><?php esc_html_e( 'Sales Pause Settings', 'pause-sales-on-woo' ); ?></h2>
+						<p class="epw-panel-sub"><?php esc_html_e( 'Configure the settings to pause sales on WooCommerce.', 'pause-sales-on-woo' ); ?></p>
 						<table class="form-table" role="presentation">
 							<?php do_settings_fields( $this->page_slug, $this->settings_section ); ?>
 						</table>
@@ -267,15 +267,15 @@ class Eraclito_Woo_Pause_Sales_Admin {
 
 				<div class="epw-tab-pane" data-pane="messaggio" style="display:none;">
 					<div class="epw-panel">
-						<h2 class="epw-panel-title"><?php esc_html_e( 'Customer message', 'eraclito-woo-pause-sales' ); ?></h2>
-						<p class="epw-panel-sub"><?php esc_html_e( 'Text, position and colors of the banner shown on the site.', 'eraclito-woo-pause-sales' ); ?></p>
+						<h2 class="epw-panel-title"><?php esc_html_e( 'Customer message', 'pause-sales-on-woo' ); ?></h2>
+						<p class="epw-panel-sub"><?php esc_html_e( 'Text, position and colors of the banner shown on the site.', 'pause-sales-on-woo' ); ?></p>
 						<table class="form-table" role="presentation">
 							<?php do_settings_fields( $this->page_slug, $this->message_section ); ?>
 						</table>
 					</div>
 				</div>
 
-				<div class="epw-actions"><?php submit_button( __( 'Save Settings', 'eraclito-woo-pause-sales' ) ); ?></div>
+				<div class="epw-actions"><?php submit_button( __( 'Save Settings', 'pause-sales-on-woo' ) ); ?></div>
 			</form>
 		</div>
 		<?php
@@ -285,7 +285,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 	 * Renderizza la descrizione della sezione
 	 */
 	public function render_settings_section() {
-		echo '<p>' . esc_html__( 'Configure the settings to pause sales on WooCommerce and show a custom message to customers.', 'eraclito-woo-pause-sales' ) . '</p>';
+		echo '<p>' . esc_html__( 'Configure the settings to pause sales on WooCommerce and show a custom message to customers.', 'pause-sales-on-woo' ) . '</p>';
 	}
 
 	/**
@@ -296,10 +296,10 @@ class Eraclito_Woo_Pause_Sales_Admin {
 		?>
 		<label>
 			<input type="checkbox" name="eraclito_wc_pause_enabled" value="1" <?php checked( 1, $value ); ?> />
-			<?php esc_html_e( 'Enable sales pause', 'eraclito-woo-pause-sales' ); ?>
+			<?php esc_html_e( 'Enable sales pause', 'pause-sales-on-woo' ); ?>
 		</label>
 		<p class="description">
-			<?php esc_html_e( 'When enabled, all WooCommerce products can no longer be purchased.', 'eraclito-woo-pause-sales' ); ?>
+			<?php esc_html_e( 'When enabled, all WooCommerce products can no longer be purchased.', 'pause-sales-on-woo' ); ?>
 		</p>
 		<?php
 	}
@@ -315,10 +315,10 @@ class Eraclito_Woo_Pause_Sales_Admin {
 			rows="5"
 			cols="50"
 			class="large-text"
-			placeholder="<?php esc_attr_e( 'Enter the message to show to customers...', 'eraclito-woo-pause-sales' ); ?>"
+			placeholder="<?php esc_attr_e( 'Enter the message to show to customers...', 'pause-sales-on-woo' ); ?>"
 		><?php echo esc_textarea( $value ); ?></textarea>
 		<p class="description">
-			<?php esc_html_e( 'The message will be shown in a banner at the top or bottom of the site.', 'eraclito-woo-pause-sales' ); ?>
+			<?php esc_html_e( 'The message will be shown in a banner at the top or bottom of the site.', 'pause-sales-on-woo' ); ?>
 		</p>
 		<?php
 	}
@@ -331,14 +331,14 @@ class Eraclito_Woo_Pause_Sales_Admin {
 		?>
 		<select name="eraclito_wc_pause_message_position">
 			<option value="top" <?php selected( $value, 'top' ); ?>>
-				<?php esc_html_e( 'Top', 'eraclito-woo-pause-sales' ); ?>
+				<?php esc_html_e( 'Top', 'pause-sales-on-woo' ); ?>
 			</option>
 			<option value="bottom" <?php selected( $value, 'bottom' ); ?>>
-				<?php esc_html_e( 'Bottom', 'eraclito-woo-pause-sales' ); ?>
+				<?php esc_html_e( 'Bottom', 'pause-sales-on-woo' ); ?>
 			</option>
 		</select>
 		<p class="description">
-			<?php esc_html_e( 'Choose where to place the message on the page.', 'eraclito-woo-pause-sales' ); ?>
+			<?php esc_html_e( 'Choose where to place the message on the page.', 'pause-sales-on-woo' ); ?>
 		</p>
 		<?php
 	}
@@ -352,7 +352,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 		$end      = get_option( 'eraclito_wc_pause_message_bg_color_end', '#990000' );
 		$dir      = get_option( 'eraclito_wc_pause_message_bg_direction', 'horizontal' );
 		?>
-		<p class="epw-color-label"><strong><?php esc_html_e( 'Start color', 'eraclito-woo-pause-sales' ); ?></strong></p>
+		<p class="epw-color-label"><strong><?php esc_html_e( 'Start color', 'pause-sales-on-woo' ); ?></strong></p>
 		<input
 			type="text"
 			name="eraclito_wc_pause_message_bg_color"
@@ -362,26 +362,26 @@ class Eraclito_Woo_Pause_Sales_Admin {
 		<p>
 			<label>
 				<input type="checkbox" id="eraclito-pause-bg-gradient" name="eraclito_wc_pause_message_bg_gradient" value="1" <?php checked( 1, $gradient ); ?> />
-				<?php esc_html_e( 'Use a gradient background', 'eraclito-woo-pause-sales' ); ?>
+				<?php esc_html_e( 'Use a gradient background', 'pause-sales-on-woo' ); ?>
 			</label>
 		</p>
 		<div class="epw-gradient-end" <?php echo $gradient ? '' : 'style="display:none;"'; ?>>
-			<p class="epw-color-label"><strong><?php esc_html_e( 'End color', 'eraclito-woo-pause-sales' ); ?></strong></p>
+			<p class="epw-color-label"><strong><?php esc_html_e( 'End color', 'pause-sales-on-woo' ); ?></strong></p>
 			<input
 				type="text"
 				name="eraclito_wc_pause_message_bg_color_end"
 				value="<?php echo esc_attr( $end ); ?>"
 				class="eraclito-color-picker"
 			/>
-			<p class="epw-color-label"><strong><?php esc_html_e( 'Direction', 'eraclito-woo-pause-sales' ); ?></strong></p>
+			<p class="epw-color-label"><strong><?php esc_html_e( 'Direction', 'pause-sales-on-woo' ); ?></strong></p>
 			<select name="eraclito_wc_pause_message_bg_direction">
-				<option value="horizontal" <?php selected( $dir, 'horizontal' ); ?>><?php esc_html_e( 'Horizontal (left to right)', 'eraclito-woo-pause-sales' ); ?></option>
-				<option value="vertical" <?php selected( $dir, 'vertical' ); ?>><?php esc_html_e( 'Vertical (top to bottom)', 'eraclito-woo-pause-sales' ); ?></option>
-				<option value="diagonal" <?php selected( $dir, 'diagonal' ); ?>><?php esc_html_e( 'Diagonal (top left to bottom right)', 'eraclito-woo-pause-sales' ); ?></option>
+				<option value="horizontal" <?php selected( $dir, 'horizontal' ); ?>><?php esc_html_e( 'Horizontal (left to right)', 'pause-sales-on-woo' ); ?></option>
+				<option value="vertical" <?php selected( $dir, 'vertical' ); ?>><?php esc_html_e( 'Vertical (top to bottom)', 'pause-sales-on-woo' ); ?></option>
+				<option value="diagonal" <?php selected( $dir, 'diagonal' ); ?>><?php esc_html_e( 'Diagonal (top left to bottom right)', 'pause-sales-on-woo' ); ?></option>
 			</select>
 		</div>
 		<p class="description">
-			<?php esc_html_e( 'Choose the banner background color. With the gradient enabled it goes from the start color to the end color in the chosen direction.', 'eraclito-woo-pause-sales' ); ?>
+			<?php esc_html_e( 'Choose the banner background color. With the gradient enabled it goes from the start color to the end color in the chosen direction.', 'pause-sales-on-woo' ); ?>
 		</p>
 		<?php
 	}
@@ -399,7 +399,7 @@ class Eraclito_Woo_Pause_Sales_Admin {
 			class="eraclito-color-picker"
 		/>
 		<p class="description">
-			<?php esc_html_e( 'Choose the banner text color.', 'eraclito-woo-pause-sales' ); ?>
+			<?php esc_html_e( 'Choose the banner text color.', 'pause-sales-on-woo' ); ?>
 		</p>
 		<?php
 	}
